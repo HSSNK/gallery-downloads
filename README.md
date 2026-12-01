@@ -2,12 +2,14 @@
 
 [Download de nieuwste stabiele APK](https://github.com/hanshssnk/UnraidGallery-Downloads/releases/latest/download/UnraidGallery.apk)
 
-Actuele stabiele versie: **1.0.0 (build 50)**.
+Actuele stabiele versie: **1.0.1 (build 51)**.
 
 Open de APK op je Android-telefoon en kies **Bijwerken**. Verwijder je bestaande installatie niet eerst. Geef je browser zo nodig toestemming om apps te installeren.
 
-![QR-code voor de stabiele APK](https://github.com/hanshssnk/UnraidGallery-Downloads/releases/download/v1.0.0/UnraidGallery-download-qr.png)
+Vanaf 1.0.1 controleert de app bij openen automatisch op stabiele updates, maximaal eenmaal per dag. Zelf controleren kan via **Account en informatie → Controleren op updates**, of vanaf het verbindingsscherm. Testversies worden genegeerd. Download en installatie beginnen pas na jouw keuze; Android vraagt toestemming.
 
-Onder Account en informatie zie je de appversie, het kanaal, de datum waarop de app op jouw toestel is bijgewerkt en de backendversie. Updates installeer je voorlopig handmatig.
+![QR-code voor de stabiele APK](https://github.com/hanshssnk/UnraidGallery-Downloads/releases/latest/download/UnraidGallery-download-qr.png)
 
-Deze repository bevat alleen downloads en instructies. De broncode wordt apart privé beheerd. De oude android-test-release blijft beschikbaar als historische testdownload.
+Onder Account en informatie zie je de appversie, het kanaal, de datum waarop de app op jouw toestel is bijgewerkt en de backendversie. De backend wordt apart bijgewerkt; voor app 1.0.1 blijft backend 1.0.0 werken.
+
+Deze repository bevat alleen downloads, updategegevens en instructies. De broncode wordt apart privé beheerd. Downloaden kan zonder GitHub-account.
